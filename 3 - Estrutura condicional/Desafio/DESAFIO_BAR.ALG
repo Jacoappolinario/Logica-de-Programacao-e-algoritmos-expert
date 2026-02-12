@@ -1,24 +1,25 @@
 Algoritmo "desafio_bar"
 
+Const
+   PRECO_CERVEJA = 5.00
+   PRECO_REFRIGERANTE = 3.00
+   PRECO_ESPETINHO = 7.00
+   VALOR_INGRESSO_HOMEM = 10.00
+   VALOR_INGRESSO_MULHER = 8.00
+   VALOR_COUVERT = 4.00
 Var
    sexoDoCliente : caractere,
-   precoCerveja, precoRefrigerante, precoEspetinhos : real
    cervejasCompradas, refrigerantesComprados, espetinhosComprados : inteiro
-   valorCerveja, valorRefrigerante, valorEspetinho : real
-   valorIngressoHomem, valorIngressoMulher : real
-   valorTotalConsumo, valorDoCouvert, valorDoIngresso, valorTotalDaConta : real
+   subtotalCervejas, subtotalRefrigerantes, subtotalEspetinhos, totalConsumo, valorIngresso, totalConta : real
 Inicio
-   precoCerveja <- 5.00
-   precoRefrigerante <- 3.00
-   precoEspetinhos <- 7.00
-   
-   valorIngressoHomem <- 10.00
-   valorIngressoMulher <- 8.00
-   
-   valorDoCouvert <- 4.00
-
    escreva("Sexo: ")
    leia(sexoDoCliente)
+   
+   enquanto (sexoDoCliente <> "M") e (sexoDoCliente <> "F") faca
+      escreval("Sexo inválido! Digite apenas M ou F.")
+      escreva("Sexo: ")
+      leia(sexoDoCliente)
+   fimenquanto
    
    escreva("Quantidade de cervejas: ")
    leia(cervejasCompradas)
@@ -27,36 +28,31 @@ Inicio
    escreva("Quantidade de espetinhos: ")
    leia(espetinhosComprados)
    
-   valorCerveja <- cervejasCompradas * precoCerveja
-   valorRefrigerante <- refrigerantesComprados * precoRefrigerante
-   valorEspetinho <- espetinhosComprados * precoEspetinhos
-   
-   valorTotalConsumo <-  valorCerveja + valorRefrigerante + valorEspetinho
-   
    se sexoDoCliente = "M" entao
-      valorDoIngresso <- valorIngressoHomem
+      valorIngresso <- VALOR_INGRESSO_HOMEM
    senao
-      se sexoDoCliente = "F" entao
-         valorDoIngresso <- valorIngressoMulher
-      senao
-         escreval("Sexo inválido!")
-      fimse
+      valorIngresso <- VALOR_INGRESSO_MULHER
    fimse
    
-   valorTotalDaConta <- valorTotalConsumo + valorDoIngresso
+   subtotalCervejas <- cervejasCompradas * PRECO_CERVEJA
+   subtotalRefrigerantes <- refrigerantesComprados * PRECO_REFRIGERANTE
+   subtotalEspetinhos <- espetinhosComprados * PRECO_ESPETINHO
+   
+   totalConsumo <-  subtotalCervejas + subtotalRefrigerantes + subtotalEspetinhos
+   totalConta <- valorIngresso + totalConsumo
    
    escreval
    escreval("RELATÓRIO:")
-   escreval("Consumo = R$ ", valorTotalConsumo:4:2)
+   escreval("Consumo = R$ ", totalConsumo:4:2)
    
-   se valorTotalConsumo > 30 entao
+   se totalConsumo > 30 entao
       escreval("Isento de Couvert")
    senao
-      valorTotalDaConta <- valorTotalDaConta + valorDoCouvert
-      escreval("Couvert = R$ ", valorDoCouvert:4:2)
+      totalConta <- totalConta + VALOR_COUVERT
+      escreval("Couvert = R$ ", VALOR_COUVERT:4:2)
    fimse
    
-   escreval("Ingresso = R$ ", valorDoIngresso:4:2)
+   escreval("Ingresso = R$ ", valorIngresso:4:2)
    escreval
-   escreva("Valor a pagar = R$ ", valorTotalDaConta:4:2)
+   escreva("Valor a pagar = R$ ", totalConta:4:2)
 Fimalgoritmo
