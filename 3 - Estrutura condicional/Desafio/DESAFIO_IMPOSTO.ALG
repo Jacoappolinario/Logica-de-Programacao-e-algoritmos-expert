@@ -1,20 +1,20 @@
 Algoritmo "desafio_imposto"
 
 const
-   // Limites de faixa de sal√°rio
+   // Limites de faixa de sal·rio
    LIMITE_ISENCAO = 3000
    LIMITE_FAIXA_1 = 5000
 
-   // Al√≠quotas sobre sal√°rio 
+   // AlÌquotas sobre sal·rio
    ALIQUOTA_ISENCAO = 0.00
    ALIQUOTA_SALARIO_FAIXA_1 = 0.10
    ALIQUOTA_SALARIO_FAIXA_2 = 0.20
 
-   // Al√≠quotas sobre outras rendas
+   // AlÌquotas sobre outras rendas
    ALIQUOTA_SERVICOS = 0.15
    ALIQUOTA_GANHOS_CAPITAL = 0.20
 
-   // Percentual m√°ximo de dedu√ß√£o permitido
+   // Percentual m·ximo de deduÁ„o permitido
    ALIQUOTA_LIMITE_DEDUCAO = 0.30
 Var
    // Rendas
@@ -35,17 +35,17 @@ Var
    valorImpostoBrutoTotal : real 
    valorImpostoTotalDevido: real
 
-   // Limites e dedu√ß√µes
+   // Limites e deduÁıes
    limiteMaximoDeducao : real 
    valorDeducaoAplicada : real 
 Inicio
-   escreva("Renda anual com sal√°rio: ")
+   escreva("Renda anual com sal·rio: ")
    leia(rendaAnualSalarios)
-   escreva("Renda anual com presta√ß√£o de servi√ßo: ")
+   escreva("Renda anual com prestaÁ„o de serviÁo: ")
    leia(rendaAnualServicos)
    escreva("Renda anual com ganho de capital: ")
    leia(rendaAnualGanhosCapital)
-   escreva("Gastos m√©dicos: ")
+   escreva("Gastos mÈdicos: ")
    leia(despesasMedicas)
    escreva("Gastos educacionais: ")
    leia(despesasEducacionais)
@@ -87,16 +87,16 @@ Inicio
    valorImpostoTotalDevido <- valorImpostoBrutoTotal - valorDeducaoAplicada
    
    escreval
-   escreval("RELAT√ìRIO DE IMPOSTO DE RENDA")
+   escreval("RELAT”RIO DE IMPOSTO DE RENDA")
    escreval
    escreval("CONSOLIDADO DE RENDA:")
-   escreval("Imposto sobre sal√°rio: ", valorImpostoSalarios:4:2)
-   escreval("Imposto sobre servi√ßos: ", valorImpostoServicos:4:2)
+   escreval("Imposto sobre sal·rio: ", valorImpostoSalarios:4:2)
+   escreval("Imposto sobre serviÁos: ", valorImpostoServicos:4:2)
    escreval("Imposto sobre ganho de capital: ", valorImpostoGanhosCapital:4:2)
    escreval
-   escreval("DEDU√á√ïES:")
-   escreval("M√°ximo dedut√≠vel: ", limiteMaximoDeducao:4:2)
-   escreval("Gastos dedut√≠veis: ", totalDespesasDedutiveis:4:2)
+   escreval("DEDU«’ES:")
+   escreval("M·ximo dedutÌvel: ", limiteMaximoDeducao:4:2)
+   escreval("Gastos dedutÌveis: ", totalDespesasDedutiveis:4:2)
    escreval
    escreval("RESUMO:")
    escreval("Imposto bruto total: ", valorImpostoBrutoTotal:4:2)

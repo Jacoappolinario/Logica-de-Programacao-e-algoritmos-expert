@@ -1,16 +1,35 @@
 Algoritmo "desafio_bar"
 
 Const
+   // Preços dos produtos
    PRECO_CERVEJA = 5.00
    PRECO_REFRIGERANTE = 3.00
    PRECO_ESPETINHO = 7.00
+   
+   // Valores de ingresso
    VALOR_INGRESSO_HOMEM = 10.00
    VALOR_INGRESSO_MULHER = 8.00
+   
+   // Valor fixo adicional
    VALOR_COUVERT = 4.00
 Var
+   // Dados do cliente
    sexoDoCliente : caractere,
-   cervejasCompradas, refrigerantesComprados, espetinhosComprados : inteiro
-   subtotalCervejas, subtotalRefrigerantes, subtotalEspetinhos, totalConsumo, valorIngresso, totalConta : real
+
+   // Quantidade de produtos
+   cervejasCompradas : inteiro
+   refrigerantesComprados : inteiro
+   espetinhosComprados : inteiro
+   
+   // Subtotais
+   subtotalCervejas : real
+   subtotalRefrigerantes : real
+   subtotalEspetinhos : real
+   
+   // Totais
+   totalConsumo : real
+   valorIngresso : real
+   totalConta : real
 Inicio
    escreva("Sexo: ")
    leia(sexoDoCliente)
