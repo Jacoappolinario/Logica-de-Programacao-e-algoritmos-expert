@@ -1,73 +1,105 @@
 Algoritmo "desafio_imposto"
 
+const
+   // Limites de faixa de sal√°rio
+   LIMITE_ISENCAO = 3000
+   LIMITE_FAIXA_1 = 5000
+
+   // Al√≠quotas sobre sal√°rio 
+   ALIQUOTA_ISENCAO = 0.00
+   ALIQUOTA_SALARIO_FAIXA_1 = 0.10
+   ALIQUOTA_SALARIO_FAIXA_2 = 0.20
+
+   // Al√≠quotas sobre outras rendas
+   ALIQUOTA_SERVICOS = 0.15
+   ALIQUOTA_GANHOS_CAPITAL = 0.20
+
+   // Percentual m√°ximo de dedu√ß√£o permitido
+   ALIQUOTA_LIMITE_DEDUCAO = 0.30
 Var
-   rendaAnualSalario, rendaAnualPrestacaoDeServico, rendaAnualGanhoDeCapital : real
-   gastosMedicos, gastosEducacionais, rendaMensal : real
-   impostoSalario, impostoServicos, impostoGanhoDeCapital : real
-   maximoDedutivel, gastosDedutiveis, impostoBrutoTotal, abatimento, impostoDevido: real
+   // Rendas
+   rendaAnualSalarios : real 
+   rendaAnualServicos : real 
+   rendaAnualGanhosCapital : real
+   rendaMensalBruta : real
+   
+   // Despesas
+   despesasMedicas : real
+   despesasEducacionais : real
+   totalDespesasDedutiveis : real
+   
+   // Impostos
+   valorImpostoSalarios : real
+   valorImpostoServicos : real
+   valorImpostoGanhosCapital : real
+   valorImpostoBrutoTotal : real 
+   valorImpostoTotalDevido: real
+
+   // Limites e dedu√ß√µes
+   limiteMaximoDeducao : real 
+   valorDeducaoAplicada : real 
 Inicio
-   escreva("Renda anual com sal·rio: ")
-   leia(rendaAnualSalario)
-   escreva("Renda anual com prestaÁ„o de serviÁo: ")
-   leia(rendaAnualPrestacaoDeServico)
+   escreva("Renda anual com sal√°rio: ")
+   leia(rendaAnualSalarios)
+   escreva("Renda anual com presta√ß√£o de servi√ßo: ")
+   leia(rendaAnualServicos)
    escreva("Renda anual com ganho de capital: ")
-   leia(rendaAnualGanhoDeCapital)
-   escreva("Gastos mÈdicos: ")
-   leia(gastosMedicos)
+   leia(rendaAnualGanhosCapital)
+   escreva("Gastos m√©dicos: ")
+   leia(despesasMedicas)
    escreva("Gastos educacionais: ")
-   leia(gastosEducacionais)
+   leia(despesasEducacionais)
    
-   rendaMensal <- rendaAnualSalario / 12
+   rendaMensalBruta <- rendaAnualSalarios / 12
    
-   se rendaMensal < 3000 entao
-      impostoSalario <- 0.00
+   se rendaMensalBruta < LIMITE_ISENCAO entao
+      valorImpostoSalarios <- 0
    senao
-      se (rendaMensal >= 3000) e (rendaMensal < 5000) entao
-         impostoSalario <- rendaAnualSalario * 10 / 100
+      se (rendaMensalBruta >= LIMITE_ISENCAO) e (rendaMensalBruta < LIMITE_FAIXA_1) entao
+         valorImpostoSalarios <- rendaAnualSalarios * ALIQUOTA_SALARIO_FAIXA_1
       senao
-         impostoSalario <- rendaAnualSalario * 20 / 100
+         valorImpostoSalarios <- rendaAnualSalarios * ALIQUOTA_SALARIO_FAIXA_2
       fimse
    fimse
    
-   se rendaAnualPrestacaoDeServico > 0 entao
-      impostoServicos <- rendaAnualPrestacaoDeServico * 15 / 100
+   se rendaAnualServicos > 0 entao
+      valorImpostoServicos <- rendaAnualServicos * ALIQUOTA_SERVICOS
    senao
-      impostoServicos <- 0.00
+      valorImpostoServicos <- 0
    fimse
    
-   se rendaAnualGanhoDeCapital > 0 entao
-      impostoGanhoDeCapital <- rendaAnualGanhoDeCapital * 20 / 100
+   se rendaAnualGanhosCapital > 0 entao
+      valorImpostoGanhosCapital <- rendaAnualGanhosCapital * ALIQUOTA_GANHOS_CAPITAL
    senao
-      impostoGanhoDeCapital <- 0.00
+      valorImpostoGanhosCapital <- 0
+   fimse
+
+   valorImpostoBrutoTotal <- valorImpostoSalarios + valorImpostoServicos + valorImpostoGanhosCapital
+   limiteMaximoDeducao <- valorImpostoBrutoTotal * ALIQUOTA_LIMITE_DEDUCAO
+   totalDespesasDedutiveis <- despesasMedicas + despesasEducacionais
+   
+   se totalDespesasDedutiveis < limiteMaximoDeducao entao
+      valorDeducaoAplicada <- totalDespesasDedutiveis
+   senao
+      valorDeducaoAplicada <- limiteMaximoDeducao
    fimse
    
-   maximoDedutivel <- (impostoSalario + impostoServicos + impostoGanhoDeCapital) * (30 / 100)
-   gastosDedutiveis <- gastosMedicos + gastosEducacionais
-   
-   impostoBrutoTotal <- impostoSalario + impostoServicos + impostoGanhoDeCapital
-   
-   se gastosDedutiveis < maximoDedutivel entao
-      abatimento <- gastosDedutiveis
-   senao
-      abatimento <- maximoDedutivel
-   fimse
-   
-   impostoDevido <- impostoBrutoTotal - abatimento
+   valorImpostoTotalDevido <- valorImpostoBrutoTotal - valorDeducaoAplicada
    
    escreval
-   escreval("RELAT”RIO DE IMPOSTO DE RENDA")
+   escreval("RELAT√ìRIO DE IMPOSTO DE RENDA")
    escreval
    escreval("CONSOLIDADO DE RENDA:")
-   escreval("Imposto sobre sal·rio: ", impostoSalario:4:2)
-   escreval("Imposto sobre serviÁos: ", impostoServicos:4:2)
-   escreval("Imposto sobre ganho de capital: ", impostoGanhoDeCapital:4:2)
+   escreval("Imposto sobre sal√°rio: ", valorImpostoSalarios:4:2)
+   escreval("Imposto sobre servi√ßos: ", valorImpostoServicos:4:2)
+   escreval("Imposto sobre ganho de capital: ", valorImpostoGanhosCapital:4:2)
    escreval
-   escreval("DEDU«’ES:")
-   escreval("M·ximo dedutÌvel: ", maximoDedutivel:4:2)
-   escreval("Gastos dedutÌveis: ", gastosDedutiveis:4:2)
+   escreval("DEDU√á√ïES:")
+   escreval("M√°ximo dedut√≠vel: ", limiteMaximoDeducao:4:2)
+   escreval("Gastos dedut√≠veis: ", totalDespesasDedutiveis:4:2)
    escreval
    escreval("RESUMO:")
-   escreval("Imposto bruto total: ", impostoBrutoTotal:4:2)
-   escreval("Abatimento: ", abatimento:4:2)
-   escreva("Imposto devido: ", impostoDevido:4:2)
+   escreval("Imposto bruto total: ", valorImpostoBrutoTotal:4:2)
+   escreval("Abatimento: ", valorDeducaoAplicada:4:2)
+   escreva("Imposto devido: ", valorImpostoTotalDevido:4:2)
 Fimalgoritmo
