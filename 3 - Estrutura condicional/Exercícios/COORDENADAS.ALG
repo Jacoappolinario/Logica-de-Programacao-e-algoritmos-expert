@@ -37,5 +37,5 @@ Inicio
       fimse
    fimse
    
-   escreva(quadrante)
+   escreval(quadrante)
 Fimalgoritmo

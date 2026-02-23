@@ -22,6 +22,6 @@ Inicio
       totalCompra <- quantidadeComprada * 7.32
    fimescolha
    
-   escreva("Valor a pagar: R$ ", totalCompra:4:2)
+   escreval("Valor a pagar: R$ ", totalCompra:4:2)
    
 Fimalgoritmo

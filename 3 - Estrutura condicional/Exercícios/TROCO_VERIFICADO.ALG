@@ -4,9 +4,8 @@ Var
    precoUnitario : real
    quantidadeComprada : inteiro
    dinheiroRecebido : real
-   resultadoCompra : real
-   saldoDevedor : real
    troco: real
+   resto : real
 Inicio
    escreva("Preço unitário do produto: ")
    leia(precoUnitario)
@@ -15,15 +14,12 @@ Inicio
    escreva("Dinheiro recebido: ")
    leia(dinheiroRecebido)
    
-   resultadoCompra <- dinheiroRecebido - (quantidadeComprada * precoUnitario)
-   
-   se resultadoCompra < 0 entao
-      saldoDevedor <- Abs(resultadoCompra)
-
-      escreva("DINHEIRO INSUFICIENTE. FALTAM ", saldoDevedor:4:2, " REAIS")
+   se dinheiroRecebido >= (quantidadeComprada * precoUnitario) entao
+      troco <- dinheiroRecebido - quantidadeComprada * precoUnitario)
+      escreval("TROCO = ", troco:4:2)
    senao
-      troco <- resultadoCompra
-      escreva("TROCO = ", troco:4:2)
+      resto <- quantidadeComprada * precoUnitario - dinheiroRecebido
+      escreval("DINHEIRO INSUFICIENTE. FALTAM ", resto:4:2, " REAIS")
    fimse
 
 Fimalgoritmo

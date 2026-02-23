@@ -1,26 +1,16 @@
 Algoritmo "multiplos"
 
 Var
-   a, b, resto, maior, menor : inteiro
+   x, y : inteiro
 Inicio
-   escreva("Digite dois numeros inteiros: ")
-   leia(a)
-   leia(b)
+   escreval("Digite dois numeros inteiros: ")
+   leia(x)
+   leia(y)
    
-   se a > b entao
-      maior <- a
-      menor <- b
+   se (x % y = 0) ou (y % x = 0) entao
+      escreval("Sao multiplos")
    senao
-      maior <- b
-      menor <- a
-   fimse
-   
-   resto <- maior % menor
-   
-   se resto = 0 entao
-      escreva("Sao multiplos")
-   senao
-      escreva("Nao sao multiplos")
+      escreval("Nao sao multiplos")
    fimse
 
 Fimalgoritmo

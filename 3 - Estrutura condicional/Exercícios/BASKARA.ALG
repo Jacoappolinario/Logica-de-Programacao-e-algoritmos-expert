@@ -13,8 +13,8 @@ Inicio
     
     delta <- Exp(b, 2) - 4 * a * c
     
-    se delta < 0 entao
-       escreva("Esta equacao nao possui raizes reais")
+    se (a = 0) ou (delta < 0) entao
+       escreval("Esta equacao nao possui raizes reais")
     senao
        x1 <- (-b + RaizQ(delta)) / (2 * a)
        x2 <- (-b - RaizQ(delta)) / (2 * a)

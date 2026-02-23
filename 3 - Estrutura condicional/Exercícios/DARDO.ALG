@@ -8,11 +8,11 @@ Inicio
    leia(distancia2)
    leia(distancia3)
    
-   se (distancia1 >= distancia2) e (distancia1 >= distancia3) entao
+   se (distancia1 > distancia2) e (distancia1 > distancia3) entao
       maiorDistancia <- distancia1
    senao
-      se (distancia2 >= distancia1) e (distancia2 >= distancia3) entao
-         maiorDistancia <- distancia2
+      se distancia2 > distancia3 entao
+         maiorDistancia <- distancia2      '
       senao
          maiorDistancia <- distancia3
       fimse

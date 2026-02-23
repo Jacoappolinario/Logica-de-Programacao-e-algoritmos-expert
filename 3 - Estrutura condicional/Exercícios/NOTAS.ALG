@@ -11,11 +11,10 @@ Inicio
    
    notaFinal <- primeiraNota + segundaNota
    
-   se notaFinal >= 60 entao
-      escreva("NOTA FINAL", notaFinal)
-   senao
-      escreval("NOTA FINAL = ", notaFinal:1:1)
-      escreva("REPROVADO")
+   escreval("NOTA FINAL = ", notaFinal:5:1)
+   
+   se notaFinal < 60 entao
+      escreval("REPROVADO")
    fimse
 
 Fimalgoritmo

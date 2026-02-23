@@ -7,12 +7,12 @@ Inicio
    leia(quantidadeGlicose)
    
    se quantidadeGlicose <= 100 entao
-      escreva("Classificacao: normal")
+      escreval("Classificacao: normal")
    senao
-      se (quantidadeGlicose > 100) e (quantidadeGlicose) <= 140 entao
-         escreva("Classificacao: elevado")
+      se quantidadeGlicose <= 140 entao
+         escreval("Classificacao: elevado")
       senao
-         escreva("Classificacao: diabetes")
+         escreval("Classificacao: diabetes")
       fimse
    fimse
 

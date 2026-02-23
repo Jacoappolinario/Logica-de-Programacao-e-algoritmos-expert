@@ -1,4 +1,8 @@
 Algoritmo "desafio_bar"
+// Autor: Jacó Apolinário
+// Data: 18/02/2026
+// Descrição: Sistema para calcular a conta de um cliente em um bar,
+// considerando consumo, ingresso e possível cobrança de couvert.
 
 Const
    // Preços dos produtos

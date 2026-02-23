@@ -1,4 +1,11 @@
 Algoritmo "desafio_imposto"
+// Autor: Jacó Apolinário
+// Data: 18/02/2026
+// Descrição: Sistema para cálculo do imposto de renda anual,
+// considerando diferentes fontes de renda (salários, serviços e
+// ganhos de capital), aplicação de alíquotas progressivas,
+// cálculo de imposto bruto total e abatimento limitado
+// por percentual máximo de dedução.
 
 const
    // Limites de faixa de salário
