@@ -24,12 +24,10 @@ Inicio
                se (X = 0) e (Y = 0) entao
                   quadrante <- "Origem"
                senao
-                  se (Y > 0) e (X = 0) entao
+                  se X = 0 entao
                      quadrante <- "Eixo Y"
                   senao
-                     se (Y = 0) e (X > 0) entao
-                        quadrante <- "Eixo X"
-                     fimse
+                     quadrante <- "Eixo X"
                   fimse
                fimse
             fimse
