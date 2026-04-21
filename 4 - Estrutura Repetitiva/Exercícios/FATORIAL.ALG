@@ -4,6 +4,7 @@ Var
    N : inteiro
    fatorial : inteiro
    i :  inteiro
+
 Inicio
    escreva("Digite o valor de N: ")
    leia(N)
@@ -21,4 +22,5 @@ Inicio
    fimpara
    
    escreval("FATORIAL = ", fatorial)
+
 Fimalgoritmo
