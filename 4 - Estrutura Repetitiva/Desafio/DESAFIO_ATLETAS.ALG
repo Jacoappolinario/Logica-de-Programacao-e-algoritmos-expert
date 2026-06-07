@@ -1,6 +1,6 @@
 Algoritmo "desafio_atletas"
 // Autor: Jacó Apolinário
-// Data: 18/02/2026
+// Data: 07/07/2026
 // Descrição: Sistema para cadastro de atletas, com validação
 // de sexo, altura e peso, gerando relatório com peso médio,
 // atleta mais alto, porcentagem de homens e altura média das
