@@ -19,9 +19,7 @@ Inicio
             se (x < 0) e (y < 0) entao
                quadrante <- "Q3"
             senao
-               se (x > 0) e (y < 0) entao
-                  quadrante <- "Q4"
-               fimse
+               quadrante <- "Q4"
             fimse
          fimse
       fimse
