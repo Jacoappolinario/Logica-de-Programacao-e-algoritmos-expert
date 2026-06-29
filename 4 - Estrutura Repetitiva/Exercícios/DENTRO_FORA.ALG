@@ -15,7 +15,7 @@ Inicio
    quantidadeFora <- 0
    
    para i de 1 ate N faca
-      escreva("Digite um nunmero: ")
+      escreva("Digite um numero: ")
       leia(X)
       
       se (x >= 10) e (x <= 20) entao

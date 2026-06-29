@@ -3,8 +3,8 @@ Algoritmo "divisao"
 Var
    N : inteiro
    i : inteiro
-   numerador : inteiro
-   denominador : inteiro
+   numerador : real
+   denominador : real
    resultado : real
    
 Inicio
@@ -20,7 +20,7 @@ Inicio
       se denominador = 0 entao
          escreval("DIVISAO IMPOSSIVEL")
       senao
-         resultado <- numerador * 1.0 / denominador
+         resultado <- numerador / denominador
          escreval("DIVISAO = ", resultado:4:2)
       fimse
    fimpara

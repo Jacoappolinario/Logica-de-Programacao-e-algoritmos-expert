@@ -25,7 +25,6 @@ Inicio
       leia(N)
    fimenquanto
    
-   totalCobaias <- 0
    totalCoelhos <- 0
    totalRatos <- 0
    totalSapos <- 0
@@ -49,8 +48,6 @@ Inicio
          leia(tipoCobaia)
       fimenquanto
       
-      totalCobaias <- totalCobaias + quantidadeCobaias
-      
       escolha tipoCobaia
       caso "C"
           totalCoelhos <- totalCoelhos + quantidadeCobaias
@@ -61,10 +58,13 @@ Inicio
       fimescolha
    fimpara
    
+   totalCobaias <- totalCoelhos + totalRatos + totalSapos
+   
    percentualCoelhos <- (totalCoelhos / totalCobaias) * 100.0
    percentualRatos <- (totalRatos / totalCobaias) * 100.0
    percentualSapos <- (totalSapos / totalCobaias) * 100.0
 
+   escreval
    escreval("RELATORIO FINAL:")
    escreval("Total: ", totalCobaias, " cobaias")
    escreval("Total de coelhos: ", totalCoelhos)
