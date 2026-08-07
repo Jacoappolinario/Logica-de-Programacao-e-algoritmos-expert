@@ -22,7 +22,7 @@ Inicio
    leia(qtdProdutos)
    
    enquanto (qtdProdutos <= 0) ou (qtdProdutos > 10) faca
-      escreva("Quantidade invalida! Digite um valor entre 1 e 10: ")
+      escreva("A quantidade de produtos deve estar entre 1 e 10. Digite novamente: ")
       leia(qtdProdutos)
    fimenquanto
    
@@ -39,7 +39,7 @@ Inicio
       leia(nomesProdutos[i])
       
       enquanto nomesProdutos[i] = "" faca
-         escreva("Nome não pode ser vazio. Digite novamente: ")
+         escreva("O nome do produto nao pode ficar vazio. Digite novamente: ")
          leia(nomesProdutos[i])
       fimenquanto
       
@@ -47,7 +47,7 @@ Inicio
       leia(precosCompra[i])
       
       enquanto precosCompra[i] <= 0 faca
-         escreva("Valor invalido! Digite novamente: ")
+         escreva("O preco de compra deve ser maior que 0. Digite novamente: ")
          leia(precosCompra[i])
       fimenquanto
       
@@ -55,7 +55,7 @@ Inicio
       leia(precosVenda[i])
       
       enquanto precosVenda[i] <= 0 faca
-         escreva("Valor invalido! Digite novamente: ")
+         escreva("O preco de venda deve ser maior que 0. Digite novamente: ")
          leia(precosVenda[i])
       fimenquanto
       
