@@ -6,8 +6,10 @@ Algoritmo "desafio_concurso"
 // gerando relatório com pessoas aprovadas, porcentagem de aprovação,
 // maior média e nota média dos aprovados, informando quando não houver
 // candidatos aprovados.
+
 Const
    MAX_PESSOAS = 10
+   
 Var
    // Controle de entrada / laço
    qtdPessoas, i: inteiro
