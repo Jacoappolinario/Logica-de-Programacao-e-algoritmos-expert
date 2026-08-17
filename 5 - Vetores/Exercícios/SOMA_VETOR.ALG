@@ -16,7 +16,7 @@ Inicio
       leia(qtdNumeros)
    fimenquanto
    
-   soma <- 0.0
+   soma <- 0
    
    para i de 0 ate qtdNumeros - 1 faca
       escreva("Digite um numero: ")

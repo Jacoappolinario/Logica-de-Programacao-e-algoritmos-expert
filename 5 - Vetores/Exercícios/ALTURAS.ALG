@@ -20,7 +20,7 @@ Inicio
       leia(qtdPessoas)
    fimenquanto
    
-   somaAlturas <- 0.0
+   somaAlturas <- 0
    menores16 <- 0
    
    para i de 1 ate qtdPessoas faca
