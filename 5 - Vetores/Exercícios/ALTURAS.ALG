@@ -3,9 +3,9 @@ Algoritmo "alturas"
 Var
    qtdPessoas : inteiro
    i : inteiro
-   nomes : vetor [1..10] de caractere
-   idades : vetor [1..10] de inteiro
-   alturas : vetor [1..10] de real
+   nomes : vetor [0..9] de caractere
+   idades : vetor [0..9] de inteiro
+   alturas : vetor [0..9] de real
    somaAlturas : real
    menores16 : inteiro
    alturaMedia : real
@@ -23,8 +23,8 @@ Inicio
    somaAlturas <- 0
    menores16 <- 0
    
-   para i de 1 ate qtdPessoas faca
-      escreval("Dados da ", i, "a pessoa:")
+   para i de 0 ate qtdPessoas - 1 faca
+      escreval("Dados da ", i + 1, "a pessoa:")
       escreva("Nome: ")
       leia(nomes[i])
       
@@ -60,15 +60,13 @@ Inicio
    escreval
    escreval("Altura média: ", alturaMedia:4:2)
    
-   porcentagemMenores16 <- (menores16 / qtdPessoas) * 100
+   porcentagemMenores16 <- (menores16 * 100.0) / qtdPessoas
    escreval("Pessoas com menos de 16 anos: ", porcentagemMenores16:4:1, "%")
    
-   se menores16 > 0 entao
-      para i de 1 ate qtdPessoas faca
-         se idades[i] < 16 entao
-            escreval(nomes[i])
-         fimse
-      fimpara
-   fimse
-   
+   para i de 0 ate qtdPessoas - 1 faca
+      se idades[i] < 16 entao
+         escreval(nomes[i])
+      fimse
+   fimpara
+
 Fimalgoritmo
