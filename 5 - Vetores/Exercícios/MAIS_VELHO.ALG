@@ -1,10 +1,10 @@
-Algoritmo "mais_velha"
+Algoritmo "mais_velho"
 
 Var
    qtdPessoas : inteiro
    i : inteiro
-   nomes : vetor [1..10] de caractere
-   idades: vetor [1..10] de inteiro
+   nomes : vetor [0..9] de caractere
+   idades: vetor [0..9] de inteiro
    nomePessoaMaisVelha : caractere
    idadePessoaMaisVelha : inteiro
    
@@ -17,14 +17,14 @@ Inicio
       leia(qtdPessoas)
    fimenquanto
    
-   para i de 1 ate qtdPessoas faca
-      escreval("Dados da ", i, "a pessoa:")
+   para i de 0 ate qtdPessoas - 1 faca
+      escreval("Dados da ", i + 1, "a pessoa:")
       escreva("Nome: ")
       leia(nomes[i])
       escreva("Idade: ")
       leia(idades[i])
       
-      se i = 1 entao
+      se i = 0 entao
          nomePessoaMaisVelha <- nomes[i]
          idadePessoaMaisVelha <- idades[i]
       senao

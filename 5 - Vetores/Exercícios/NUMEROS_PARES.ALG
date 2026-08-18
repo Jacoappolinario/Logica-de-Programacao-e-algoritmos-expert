@@ -15,26 +15,24 @@ Inicio
       leia(qtdNumeros)
    fimenquanto
    
-   qtdPares <- 0
-   
    para i de 0 ate qtdNumeros - 1 faca
       escreva("Digite um numero: ")
       leia(numeros[i])
-      
-      se numeros[i] % 2 = 0 entao
-         qtdPares <- qtdPares + 1
-      fimse
    fimpara
+   
+   qtdPares <- 0
    
    escreval
    escreval("NUMEROS PARES:")
    para i de 0 ate qtdNumeros - 1 faca
       se numeros[i] % 2 = 0 entao
          escreva(numeros[i], "  ")
+         qtdPares <- qtdPares + 1
       fimse
    fimpara
    
    escreval
-   escreva("QUANTIDADE DE PARES = ", qtdPares)
+   escreval
+   escreval("QUANTIDADE DE PARES = ", qtdPares)
    
 Fimalgoritmo

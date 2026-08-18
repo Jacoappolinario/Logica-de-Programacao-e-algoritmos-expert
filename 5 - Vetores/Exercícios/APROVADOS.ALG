@@ -3,9 +3,9 @@ Algoritmo "aprovados"
 Var
    qtdAlunos: inteiro
    i: inteiro
-   nomes: vetor [1..10] de caractere
-   primeirasNotas: vetor [1..10] de real
-   segundasNotas: vetor [1..10] de real
+   nomes: vetor [0..9] de caractere
+   primeirasNotas: vetor [0..9] de real
+   segundasNotas: vetor [0..9] de real
    mediaNotas: real
    
 Inicio
@@ -17,8 +17,8 @@ Inicio
       leia(qtdAlunos)
    fimenquanto
    
-   para i de 1 ate qtdAlunos faca
-      escreval("Digite nome, primeira e segunda nota do ", i, "o aluno: ")
+   para i de 0 ate qtdAlunos - 1 faca
+      escreval("Digite nome, primeira e segunda nota do ", i + 1, "o aluno: ")
       leia(nomes[i])
       leia(primeirasNotas[i])
       leia(segundasNotas[i])
@@ -40,7 +40,7 @@ Inicio
    fimpara
    
    escreval("Alunos aprovados: ")
-   para i de 1 ate qtdAlunos faca
+   para i de 0 ate qtdAlunos - 1 faca
       mediaNotas <- (primeirasNotas[i] + segundasNotas[i]) / 2
       
       se mediaNotas >= 6 entao
