@@ -4,9 +4,9 @@ Var
    qtdProdutos: inteiro
    i: inteiro
    
-   nomesProdutos: vetor [1..10] de caractere
-   precosCompra: vetor [1..10] de real
-   precosVenda: vetor [1..10] de real
+   nomesProdutos: vetor [0..9] de caractere
+   precosCompra: vetor [0..9] de real
+   precosVenda: vetor [0..9] de real
    
    percentualLucro: real
    qtdLucrosAbaixo10: inteiro
@@ -33,8 +33,8 @@ Inicio
    valorTotalCompra <- 0
    valorTotalVenda <- 0
    
-   para i de 1 ate qtdProdutos faca
-      escreval("Produto ", i, ": ")
+   para i de 0 ate qtdProdutos - 1 faca
+      escreval("Produto ", i + 1, ": ")
       escreva("Nome: ")
       leia(nomesProdutos[i])
       

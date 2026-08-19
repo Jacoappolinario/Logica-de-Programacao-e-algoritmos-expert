@@ -6,8 +6,8 @@ Var
    qtdHomens: inteiro
    somaAlturasMulheres: real
    i: inteiro
-   alturas: vetor [1..10] de real
-   generos: vetor [1..10] de caractere
+   alturas: vetor [0..9] de real
+   generos: vetor [0..9] de caractere
    menorAltura: real
    maiorAltura: real
    mediaAlturasMulheres: real
@@ -25,8 +25,8 @@ Inicio
    qtdHomens <- 0
    somaAlturasMulheres <- 0
    
-   para i de 1 ate qtdPessoas faca
-      escreva("Altura da ", i, "a pessoa: ")
+   para i de 0 ate qtdPessoas - 1 faca
+      escreva("Altura da ", i + 1, "a pessoa: ")
       leia(alturas[i])
       
       enquanto alturas[i] <= 0 faca
@@ -34,7 +34,7 @@ Inicio
          leia(alturas[i])
       fimenquanto
       
-      escreva("Genero da ", i, "a pessoa: ")
+      escreva("Genero da ", i + 1, "a pessoa: ")
       leia(generos[i])
       
       enquanto (generos[i] <> "M") e (generos[i] <> "F") faca
@@ -42,7 +42,7 @@ Inicio
          leia(generos[i])
       fimenquanto
       
-      se i = 1 entao
+      se i = 0 entao
          menorAltura <- alturas[i]
          maiorAltura <- alturas[i]
       senao
