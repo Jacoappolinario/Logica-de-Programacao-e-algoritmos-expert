@@ -15,8 +15,6 @@ Inicio
       leia(tamanhoMatriz)
    fimenquanto
    
-   somaAcimaDiagonal <- 0
-   
    para i de 0 ate tamanhoMatriz - 1 faca
       para j de 0 ate tamanhoMatriz - 1 faca
          escreva("Elemento [", i, ",", j, "]: ")
@@ -25,6 +23,14 @@ Inicio
          se i < j entao
             somaAcimaDiagonal <- somaAcimaDiagonal + elementos[i, j]
          fimse
+      fimpara
+   fimpara
+   
+   somaAcimaDiagonal <- 0
+   
+   para i de 0 ate tamanhoMatriz - 1 faca
+      para j de i + 1 ate tamanhoMatriz - 1 faca
+         somaAcimaDiagonal <- somaAcimaDiagonal + elementos[i, j]
       fimpara
    fimpara
    
