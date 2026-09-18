@@ -71,14 +71,18 @@ Inicio
    fimpara
    escreval
    
-   escreval("MATRIZ ALTERADA:")
    para i de 0 ate tamanhoMatriz - 1 faca
       para j de 0 ate tamanhoMatriz - 1 faca
          se elementos[i, j] < 0 entao
-            escreva((elementos[i, j] * elementos[i, j]):3:1, " ")
-         senao
-            escreva(elementos[i, j]:3:1, " ")
+            elementos[i, j] <- elementos[i, j] * elementos[i, j]
          fimse
+      fimpara
+   fimpara
+   
+   escreval("MATRIZ ALTERADA:")
+   para i de 0 ate tamanhoMatriz - 1 faca
+      para j de 0 ate tamanhoMatriz - 1 faca
+         escreva(elementos[i, j]:3:1, " ")
       fimpara
       escreval
    fimpara
