@@ -6,6 +6,11 @@ Var
    qtdMeses : inteiro
    valorPrestacao : real
 
+// Parametros:
+//   total: valor total do imóvel
+//   entrada: valor pago na entrada do financiamento
+//   meses: quantidades de meses em que o restante será financiado
+// Efeito: retorna o valor da prestação do financiamento sem juros
 funcao prestacao(total: real; entrada: real; meses: inteiro) : real
 inicio
    retorne (total - entrada) / meses
@@ -20,7 +25,7 @@ Inicio
       leia(valorTotalImovel)
    fimenquanto
    
-   escreva("Valor pago de entrada: ")
+   escreva("Valor pago na entrada: ")
    leia(valorEntradaImovel)
    
    enquanto valorEntradaImovel <= 0 faca
@@ -33,7 +38,7 @@ Inicio
       leia(valorEntradaImovel)
    fimenquanto
    
-   escreva("Sera financiado em quantos meses: ")
+   escreva("Sera financiado em quantos meses? ")
    leia(qtdMeses)
    
    enquanto qtdMeses < 1 faca
