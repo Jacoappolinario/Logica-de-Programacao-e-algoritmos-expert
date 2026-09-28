@@ -42,6 +42,7 @@ fimfuncao
 Var
    baseRetangulo, alturaRetangulo : real
    diagonal, area, perimetro : real
+
 Inicio
    escreva("Digite o valor da base do retangulo: ")
    leia(baseRetangulo)
