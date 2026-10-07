@@ -5,7 +5,7 @@ Algoritmo "temperatura"
 // Efeito: retorna a temperatura equivalente em Celsius
 funcao fahrenheitParaCelsius(f: real) : real
 inicio
-   retorne 5 / 9 * (f - 32)
+   retorne 5.0 / 9.0 * (f - 32)
 fimfuncao
 
 Var
